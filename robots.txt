@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://millicodedress.github.io/apex-legends-loadout-manager/sitemap.xml
